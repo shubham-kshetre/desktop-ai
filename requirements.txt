@@ -1,0 +1,9 @@
+google-genai 
+mss 
+pillow 
+numpy
+pyaudio 
+SpeechRecognition 
+pyttsx3 
+webrtcvad 
+numpy
